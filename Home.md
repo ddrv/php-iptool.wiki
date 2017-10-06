@@ -1,2 +1,2 @@
 [[img/iptool.png]]
-Welcome to the iptool wiki!
+> IP Tool. Define data by IP Address
