@@ -109,7 +109,6 @@ Use Converter class for create database
          */
         'info' => 2,
     );
-    $converter->addNetworks('networksSCV', 'ip', 0, 1, $data);
     ```
 
 9. Add definite intervals. Use the addNetworks() method with parameters:
