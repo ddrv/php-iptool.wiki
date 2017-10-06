@@ -121,7 +121,7 @@ Use Converter class for create database
     * column of last IP adderss. The account is from 0;
     * definite format of intervals.
     ```php
-    $converter->addNetworks('networksSCV', 'long', 0, 1, $networks);
+    $converter->addNetworks('networksCSV', 'long', 0, 1, $networks);
     ```
 10. Run compile database
     ```php
