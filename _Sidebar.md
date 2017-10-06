@@ -2,6 +2,7 @@
 * [Install library](Install)
 * [Using library](Using)
 * [Create database](Create)
+* [Database format](Format)
 * [Examples](Examples)
     * [Creation geobase from Maxmind GeoLite2 Country](ExampleGeolite2Country)
     * [Creation geobase from Maxmind GeoLite2 City](ExampleGeolite2City)
