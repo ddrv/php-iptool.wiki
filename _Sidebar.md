@@ -1,2 +1,2 @@
-* [Home](Home.md)
-* [Install library](Install.md)
+* [Home](Home)
+* [Install library](Install)
