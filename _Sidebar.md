@@ -3,5 +3,5 @@
 * [Using library](Using)
 * [Create database](Create)
 * [Examples](Examples)
-    * [Creation geobase from Maxmind GeoLite2 Country](Examples/Geolite2Country)
-    * [Creation geobase from Maxmind GeoLite2 City](Examples/Geolite2City)
+    * [Creation geobase from Maxmind GeoLite2 Country](ExampleGeolite2Country)
+    * [Creation geobase from Maxmind GeoLite2 City](ExampleGeolite2City)
