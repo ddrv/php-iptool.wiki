@@ -1,4 +1,4 @@
-# Format database
+# Database format
 
 |Size|Define|
 |---|---|
