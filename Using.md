@@ -50,3 +50,42 @@ Array
         )
 )
 ```
+
+## Get all items in register
+```php
+print_r($iptool->getRegister('country'));
+```
+```text
+Array
+(
+    [1] => Array
+        (
+            [code] => cn
+            [name] => China
+        )
+    [2] => Array
+        (
+            [code] => es
+            [name] => Spain
+        )
+...
+    [N] => Array
+        (
+            [code] => jp
+            [name] => Japan
+        )
+)
+```
+
+## Get register item
+```php
+print_r($iptool->getRegister('country',2));
+```
+```text
+Array
+    (
+        [code] => cn
+        [name] => China
+    )
+)
+```
