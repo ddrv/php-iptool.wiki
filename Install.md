@@ -6,6 +6,9 @@
 
 ## Install with composer
 1. Add to `composer.json`:
+    ```text
+    composer require ddrv/iptool
+    ```
     ```json
     {
         "require": {
