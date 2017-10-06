@@ -121,12 +121,17 @@ Use Converter class for create database
     * column of last IP adderss. The account is from 0;
     * definite format of intervals.
     ```php
-    $converter->addNetworks('networksCSV', 'long', 0, 1, $networks);
+    $converter->addNetworks('networksCSV', 'ip', 0, 1, $networks);
     ```
 10. Run compile database
     ```php
-    $dbFile = 'path/to/created/database.file';
-    $converter->create($dbFile);
+    $errors = $converter->getErrors();
+    if (!$errors) {
+        $dbFile = 'path/to/created/database.file';
+        $converter->create($dbFile);
+    } else {
+        print_r($errors);
+    }
     ```
     Wait and use!
 
