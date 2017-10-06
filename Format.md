@@ -19,4 +19,4 @@
 |?|Database of Register RC|
 |4|Unixstamp of database creation time|
 |128|Author|
-|Not constant|Database license|
+|?|Database license|
