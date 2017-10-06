@@ -1,0 +1,1 @@
+&copy; [Ivan Dudarev](http://ddrv.ru)
