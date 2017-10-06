@@ -5,9 +5,9 @@
 * PHP Extention PDO SQLite
 
 ## Install with composer
-1. Add to `composer.json`:
+1. Add package to requires:
     ```text
-    composer require ddrv/iptool
+    php composer.phar require ddrv/iptool
     ```
     ```json
     {
