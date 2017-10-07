@@ -1,4 +1,7 @@
-# Navigation [RU](Navigation.RU)
+# Navigation 
+
+languages: **EN** [RU](Navigation.RU)
+
 * [Home](Home)
 * [Install library](Install.EN)
 * [Using library](Using.EN)
