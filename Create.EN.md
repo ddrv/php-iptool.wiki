@@ -1,4 +1,5 @@
 # Create database
+[RU](Create.RU)
 Use Converter class for create database
 1. Prepare files describing the intervals and registers from which you are going to compile a binary database. These files should look like a relational database table.
     ###### for example
@@ -135,4 +136,4 @@ Use Converter class for create database
     ```
     Wait and use!
 
-[See examples](Examples)
+[See examples](Examples.EN)
