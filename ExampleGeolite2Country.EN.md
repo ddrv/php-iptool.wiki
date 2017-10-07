@@ -1,3 +1,8 @@
+# Example DB from GeoLite2 Country
+
+language: **EN** [RU](ExampleGeolite2Country.RU)
+
+
 ```php
 <?php
 $tmpDir = __DIR__.DIRECTORY_SEPARATOR.'tmp';

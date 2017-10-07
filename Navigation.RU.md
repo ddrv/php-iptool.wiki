@@ -1,6 +1,6 @@
 # Навигация
 
-languages: [EN](Navigation.EN) **RU**
+Язык: [EN](Navigation.EN) **RU**
 
 * [Главная](Home)
 * [Установка библиотеки](Install.RU)

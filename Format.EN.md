@@ -1,6 +1,8 @@
 # Database format
 
-|Size|Define|
+language: **EN** [RU](Format.RU)
+
+|Size|Caption|
 |---|---|
 |3|A control word that confirms the authenticity of the file. It is always equal to DIT|
 |1|Unpack format for header size reading|

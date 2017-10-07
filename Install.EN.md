@@ -1,4 +1,7 @@
 # Install
+
+language: **EN** [RU](Install.RU)
+
 ## Requiriments
 * PHP 5.3 or later
 * PHP Extention PDO

@@ -2,7 +2,7 @@
 > IP Tool. Define data by IP Address
 
 Language
- * [EN](Navigation.EN)
- * [RU](Navigation.RU)
+ * [English](Navigation.EN)
+ * [Русский](Navigation.RU)
 
 

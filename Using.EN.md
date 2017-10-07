@@ -1,4 +1,7 @@
 # Using
+
+language: **EN** [RU](Using.RU)
+
 ## Initialization IP Tool
 ```php
 $iptool = new \Ddrv\Iptool\Iptool('/path/to/iptool.database');
