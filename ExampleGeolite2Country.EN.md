@@ -1,4 +1,4 @@
-#[Documentation](Navigation.EN) / [Examples](Examples.EN) / Example DB from GeoLite2 Country
+# [Documentation](Navigation.EN) / [Examples](Examples.EN) / Example DB from GeoLite2 Country
 
 language: **EN** [RU](ExampleGeolite2Country.RU)
 
