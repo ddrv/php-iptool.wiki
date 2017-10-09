@@ -1,4 +1,4 @@
-# Install
+# [Documentation](Navigation.EN) / Install
 
 language: **EN** [RU](Install.RU)
 

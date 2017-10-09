@@ -1,4 +1,4 @@
-# Examples
+# [Documentation](Navigation.EN) / Examples
 
 language: **EN** [RU](Examples.RU)
 
