@@ -1,4 +1,4 @@
-# [Документация](Navigation.RU) / Пример создания БД используя данные GeoLite2 City
+# [Документация](Navigation.RU) / [Примеры](Examples.RU) / Пример создания БД используя данные GeoLite2 City
 
 Язык: [EN](ExampleGeolite2City.EN) **RU**
 
