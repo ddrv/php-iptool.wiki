@@ -1,6 +1,6 @@
-# Examples
+# Примеры
 
-language: [EN](Examples.EN) **RU**
+Язык: [EN](Examples.EN) **RU**
 
-* [DB from GeoLite2 Country](ExampleGeolite2Country.EN)
-* [DB from GeoLite2 City](ExampleGeolite2City.EN)
+* [БД из GeoLite2 Country](ExampleGeolite2Country.EN)
+* [БД из GeoLite2 City](ExampleGeolite2City.EN)

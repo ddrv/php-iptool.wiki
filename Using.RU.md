@@ -1,13 +1,13 @@
-# Using
+# Использование
 
-language: [EN](Using.EN) **RU**
+Язык: [EN](Using.EN) **RU**
 
-## Initialization IP Tool
+## Инициализация IP Tool
 ```php
 $iptool = new \Ddrv\Iptool\Iptool('/path/to/iptool.database');
 ```
 
-## Get information about created database
+## Получение информации о базе данных
 ```php
 print_r($iptool->about());
 ```
@@ -31,7 +31,7 @@ Array
         )
 )
 ```
-## Search information about IP Address
+## Поиск информации об IP адресе
 ```php
 print_r($iptool->find('81.32.17.89'));
 ```
@@ -54,7 +54,7 @@ Array
 )
 ```
 
-## Get all items in register
+## Получить все элементы справочника
 ```php
 print_r($iptool->getRegister('country'));
 ```
@@ -80,7 +80,7 @@ Array
 )
 ```
 
-## Get register item
+## Получение элемента справочника по его порядковому номеру
 ```php
 print_r($iptool->getRegister('country',2));
 ```

@@ -1,24 +1,23 @@
-# Database format
+# Формат базы данных
 
-language: [EN](Format.EN) **RU**
+Язык: [EN](Format.EN) **RU**
 
-|Size|Caption|
+|Размер|Описание|
 |---|---|
-|3|A control word that confirms the authenticity of the file. It is always equal to DIT|
-|1|Unpack format for header size reading|
-|1 or 4|Header size (L)|
-|1|Iptool format version|
-|1|Registers count (RC)|
-|4|Size of main database unpack format (F)|
-|F|Main database unpack format|
-|4|Size of registers unpack formats (RF)|
-|RF*(RC+1)|Registers unpack formats|
-|1024|Index of first octets|
-|?|Database of intervals|
-|?|Database of Register 1|
-|?|Database of Register 2|
+|3|Контрольное слово для проверки принадлености файла к библиотеке. Всегда равно DIT|
+|1|Формат unpak для чтения размера заголовка|
+|1 или 4|Размер заголовка (L)|
+|1|Версия формата Iptool|
+|1|Количество справочников (RC)|
+|4|Размер формата unpack описания справочников (RF)|
+|RF|Формат unpack описания справочников|
+|RF*(RC+1)|Описания справочников|
+|1024|Индекс первых октетов|
+|?|БД диапазонов|
+|?|БД справочника 1|
+|?|БД справочника 2|
 |...|...|
-|?|Database of Register RC|
-|4|Unixstamp of database creation time|
-|128|Author|
-|?|Database license|
+|?|БД справочника RC|
+|4|Время создания БД в формате Unixstamp|
+|128|Автор БД|
+|?|Лицензия БД|

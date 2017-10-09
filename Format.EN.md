@@ -9,10 +9,9 @@ language: **EN** [RU](Format.RU)
 |1 or 4|Header size (L)|
 |1|Iptool format version|
 |1|Registers count (RC)|
-|4|Size of main database unpack format (F)|
-|F|Main database unpack format|
-|4|Size of registers unpack formats (RF)|
-|RF*(RC+1)|Registers unpack formats|
+|4|Size of registers metadata unpack formats (RF)|
+|RF|Registers metadata unpack format|
+|RF*(RC+1)|Registers metadata|
 |1024|Index of first octets|
 |?|Database of intervals|
 |?|Database of Register 1|
