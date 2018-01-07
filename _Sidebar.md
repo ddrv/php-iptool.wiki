@@ -1,3 +1,3 @@
-[IP Tool v1.0.7](http://github.com/ddrv/iptool) 
+[IP Tool](http://github.com/ddrv/iptool) 
  * [English](Navigation.EN)
  * [Русский](Navigation.RU)
